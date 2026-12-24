@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LeafLoop Setup — We build your hydroponic farm and train your team</title>
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 8.5A11.5 11.5 0 1 1 5 19"/><path d="M3 9h5l1-5"/><path d="M11 21c0-7 4-10 11-10 0 7-4 11-11 10zM11 21l6-6"/>
+  </symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top"><svg><use href="#logo"/></svg>LEAFLOOP <em>setup</em></a>
+  <nav id="menu"><a href="#services">Services</a><a href="#packages">Packages</a><a href="#costs">Costs &amp; earnings</a><a href="#training">Training</a><a href="#faq">FAQ</a></nav>
+  <a class="btn sm" href="#book">Book a visit</a>
+  <button class="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false">≡</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow"><span>Turnkey hydroponics</span> Hyderabad</p>
+      <h1>You bring<br>the space.<br>We grow the <em>farm.</em></h1>
+      <p class="lead">Book or register with us and we handle the whole hydroponic setup — site survey, design, installation, first crop, and training for you and your staff.</p>
+      <ol class="how" aria-label="How it works"><li><b>1</b>We build your farm</li><li><b>2</b>We train your team</li><li><b>3</b>We support your crop</li></ol>
+      <p class="from">Setups from <strong id="from"></strong> <span class="sample">Sample price</span></p>
+      <a class="btn" href="#book">Book a site visit <i>↓</i></a> <a class="pill" href="#packages">See packages</a>
+    </div>
+    <figure class="shot"><img src="assets/leaves.jpg" alt="Close-up of frilly green lettuce leaves"><figcaption><small class="kicker">What you get</small>A working farm and a team that can run it</figcaption></figure>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head"><div><p class="label" data-n="01">Services</p><h2>Everything from <em>empty space</em> to first harvest.</h2></div><p>One team for design, installation, training and support.</p></div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <p class="label" data-n="02">Packages</p>
+    <h2>Pick a size. <em>We tailor the rest.</em></h2>
+    <div class="grid3 packs" id="packs"></div>
+    <p class="mono note">Prices are samples, and capacities are indicative. Your final price is quoted in writing after the site visit.</p>
+  </div>
+</section>
+
+<section id="costs">
+  <div class="wrap">
+    <div class="head"><div><p class="label" data-n="03">Costs &amp; earnings</p><h2>Know the numbers <em>before you build.</em></h2></div><p>No return is promised. Change the assumptions and see what they do.</p></div>
+    <div class="money">
+      <article class="card"><small class="kicker">Pay once</small><h3>Setup cost</h3><p>Site work, structure, channels and tanks, pumps, dosing, sensors, taxes and transport.</p></article>
+      <article class="card"><small class="kicker">Pay every month</small><h3>Running cost</h3><p>Seeds, nutrients, power, water, labour, packaging, delivery, maintenance and any rent.</p></article>
+      <article class="card"><small class="kicker">How to fund it</small><h3>Own funds, loan or scheme</h3><p>Ask us about bank loans and government schemes. Eligibility and terms vary, and approval is not guaranteed.</p></article>
+    </div>
+    <div class="card calc">
+      <div>
+        <label for="area">Growing area <strong id="area-v"></strong></label><input type="range" id="area" min="100" max="5000" step="50" value="600">
+        <label for="price">Selling price per head <strong id="price-v"></strong></label><input type="range" id="price" min="20" max="120" step="5" value="50">
+        <label for="cost">Running cost per head <strong id="cost-v"></strong></label><input type="range" id="cost" min="10" max="80" step="5" value="35">
+        <label for="loss">Crop lost or unsold <strong id="loss-v"></strong></label><input type="range" id="loss" min="0" max="50" step="5" value="20">
+      </div>
+      <div>
+        <div class="stats" aria-live="polite">
+          <div><output id="heads"></output><small>heads sold / month</small></div>
+          <div><output id="revenue"></output><small>sales / month</small></div>
+          <div><output id="running"></output><small>running cost / month</small></div>
+          <div><output id="surplus"></output><small>left over / month</small></div>
+        </div>
+        <p>Suggested package: <strong id="fit"></strong></p>
+        <p class="mono">Illustration only, not a forecast. Assumes 2 plant sites per sq ft and a 35-day grow-out. "Left over" is before setup cost, loan repayment and tax. It can be negative.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="training">
+  <div class="wrap">
+    <div class="head"><div><p class="label" data-n="04">Training</p><h2>Your team learns <em>by doing.</em></h2></div><p>Hands-on sessions on your own system, for owners and staff. Add your headcount when you book.</p></div>
+    <div class="timeline" id="modules"></div>
+  </div>
+</section>
+
+<section id="promise">
+  <div class="wrap">
+    <p class="label" data-n="05">What you can expect</p>
+    <h2>Clear terms, <em>in writing.</em></h2>
+    <div class="money">
+      <article class="card"><h3>Itemised quote</h3><p>Every part, its price and what is not included, before you pay.</p></article>
+      <article class="card"><h3>Honest risks</h3><p>Power cuts, heat, pests and unsold produce can all cut earnings. We plan for them with you.</p></article>
+      <article class="card"><h3>No buy-back promise</h3><p>We do not currently guarantee to buy your harvest. Plan your buyers before you build.</p></article>
+    </div>
+    <div id="stories"></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap split">
+    <div><p class="label" data-n="06">FAQ</p><h2>Before you <em>book.</em></h2></div>
+    <div class="timeline plain" id="faqs"></div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap split">
+    <div>
+      <p class="label" data-n="07">Register</p>
+      <h2>Book your <em>setup.</em></h2>
+      <p class="muted">Tell us about your space. We'll use this to plan the site visit.</p>
+      <p class="mono demo">Demo: requests are saved only in this browser. Nothing is sent.</p>
+      <div class="contacts" id="contacts"></div>
+      <div id="mine"></div>
+    </div>
+    <div class="card">
+      <form id="form">
+        <label>Full name<input name="name" required autocomplete="name"></label>
+        <label>Phone<input name="phone" type="tel" required pattern="[0-9+ \-]{10,15}" title="10–15 digits" autocomplete="tel"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Area / locality<input name="locality" required></label>
+        <label>Space type<select name="space"><option>Rooftop</option><option>Indoor room</option><option>Polyhouse</option><option>Open leased land</option></select></label>
+        <label>Approx. area (sq ft)<input name="area" type="number" min="50" required></label>
+        <label>Package<select name="pack" id="pack"></select></label>
+        <label>Staff to train<input name="staff" type="number" min="0" max="50" value="2"></label>
+        <label class="full">Preferred visit date<input name="date" type="date" required></label>
+        <label class="full">Anything else?<textarea name="notes" rows="3"></textarea></label>
+        <button class="btn full">Register &amp; book visit <i>→</i></button>
+      </form>
+      <div id="done" hidden role="status"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="wordmark"><svg><use href="#logo"/></svg>LEAFLOOP</div>
+  <div class="foot"><span>LeafLoop Setup · Hydroponic farm installation and training · Demo site</span><a href="#top">Back to top ↑</a></div>
+</footer>
+<nav class="tabbar" aria-label="Quick links">
+  <a href="#top"><span aria-hidden="true">⌂</span>Home</a><a href="#packages"><span aria-hidden="true">▦</span>Packages</a><a href="#costs"><span aria-hidden="true">₹</span>Costs</a><button type="button" data-help><span aria-hidden="true">?</span>Help</button><a class="go" href="#book"><span aria-hidden="true">✓</span>Book</a>
+</nav>
+<button type="button" class="helper btn sm" data-help>Help me choose</button>
+<dialog id="help" aria-labelledby="help-title">
+  <button type="button" class="x" aria-label="Close">✕</button>
+  <h3 id="help-title">How much space do you have?</h3>
+  <div id="choices"></div>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>

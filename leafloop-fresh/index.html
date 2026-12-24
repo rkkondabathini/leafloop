@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LeafLoop Fresh — Hydroponic lettuce delivered in Hyderabad</title>
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 8.5A11.5 11.5 0 1 1 5 19"/><path d="M3 9h5l1-5"/><path d="M11 21c0-7 4-10 11-10 0 7-4 11-11 10zM11 21l6-6"/>
+  </symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top"><svg><use href="#logo"/></svg>LEAFLOOP <em>fresh</em></a>
+  <label class="loc"><small>Deliver to</small><select id="area" aria-label="Delivery area"></select></label>
+  <input id="search" type="search" placeholder="Search romaine, butterhead, salad…" aria-label="Search products">
+  <button class="pill" id="orders-btn">My orders</button>
+  <button class="btn sm" id="cart-btn">Cart <b id="count">0</b></button>
+</header>
+
+<main id="top" class="wrap">
+  <div class="banner">
+    <div>
+      <small class="kicker">Grown in water, not soil</small>
+      <h1>Crisp lettuce,<br>harvested the <em>same day.</em></h1>
+      <p>Hydroponic greens from our Central Hyderabad hub to your door, kept cold the whole way.</p>
+      <ul class="chips"><li>Free delivery over ₹299</li><li>Morning &amp; evening slots</li><li>Cash on delivery</li></ul>
+    </div>
+    <img src="assets/lettuce.jpg" alt="Head of green leaf lettuce">
+  </div>
+
+  <div class="cats" id="cats"></div>
+  <div class="bar"><h2 id="title"></h2><label class="mono">Sort <select id="sort"><option value="">Recommended</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div>
+  <div class="products" id="products"></div>
+  <p class="mono demo">Demo store: products, prices and delivery areas are samples. No real orders or payments are taken.</p>
+</main>
+
+<footer class="wrap">
+  <div class="wordmark"><svg><use href="#logo"/></svg>LEAFLOOP</div>
+  <div class="foot"><span>LeafLoop Fresh · Hydroponic lettuce · Demo site</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<button class="floating btn" id="floating" hidden></button>
+<nav class="tabbar" aria-label="Shop">
+  <a href="#top"><span aria-hidden="true">⌂</span>Home</a><a href="#cats"><span aria-hidden="true">▦</span>Shop</a><button type="button" data-open="cart"><span aria-hidden="true">🛒</span>Cart</button><button type="button" data-open="orders"><span aria-hidden="true">≡</span>Orders</button>
+</nav>
+<dialog id="drawer" aria-label="Cart and orders">
+  <div class="drawer-head"><h3 id="drawer-title"></h3><button id="close" aria-label="Close">✕</button></div>
+  <div id="drawer-body"></div>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>
