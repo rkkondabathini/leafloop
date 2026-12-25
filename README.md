@@ -23,3 +23,9 @@ python3 -m http.server 8002 --bind 127.0.0.1 -d leafloop-fresh
 - Bookings and orders are saved only in the visitor's browser. There is no backend or payment.
 - Prices, products, packages, delivery areas and calculator defaults are samples.
 - Contact details and grower stories are empty; add them at the top of `leafloop-setup/main.js`.
+
+## Presentations
+
+Open `presentations/index.html` in a browser. Each deck has 18 slides and works offline.
+
+Keys: arrows or space to move, `F` full screen, `N` speaker notes, `G` overview, `R` scroll view. To save as PDF, print from the browser.
